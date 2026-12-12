@@ -10,7 +10,10 @@ You can start from a chart, Pine Studio or the Alerts window.
 - **In Pine Studio.** Choose **Create Alert** from the script's menu. You can use the current code in the editor, including unsaved edits that compile.
 - **In the Alerts window.** Click **Create Script Alert**, then choose a script from the library.
 
-Check the market and timeframe, select a **Condition**, and click **Create**. When the script offers one condition, the sheet selects it for you. Expand **Script inputs** to set values for this alert.
+1. Click the symbol to change markets. Pick a **Timeframe** or choose **Custom** and type an interval such as `22m`.
+2. Select a **Condition**. If the script offers one condition, the sheet selects it for you.
+3. Expand **Script inputs** to change input values for this alert. Expand **Notifications** to choose how you hear about it.
+4. Click **Create**.
 
 ![The Create Script Alert sheet with a named condition on Binance BTCUSDT](/images/alerts/script-alert.png)
 
@@ -25,7 +28,7 @@ Strategies can send signals with `alert()`. Simulated order fills cannot trigger
 
 ## Delivery and expiration
 
-Enter an optional **Alert name** and choose **Expiration** if you want monitoring to stop on a date. On macOS, **Desktop notifications** and **Play sound** use your settings in **Settings ▸ Notifications**. Use **Send to webhooks** to choose any endpoints for the alert. See [Delivery, background and webhooks](/alerts/delivery).
+Enter an optional **Alert name** and set **Expiration** to stop monitoring after one, seven or thirty days. On macOS, **Desktop notifications** and **Play sound** use your settings in **Settings ▸ Notifications**. Use **Send to webhooks** to choose any endpoints for the alert. See [Delivery, background and webhooks](/alerts/delivery).
 
 Alerts watch live data. On [delayed markets](/markets/symbol-search#delayed-prices), signals arrive when the data does, and bars can confirm later than their scheduled close. DegenView records the actual trigger time.
 
