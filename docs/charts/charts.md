@@ -103,7 +103,7 @@ The button then reads **ETH**, **24h** or **23h**, and the bars outside the regu
 - On Alpaca's free plan, bars outside regular hours are 15 minutes late.
 - The night of **24 hours** comes from Blue Ocean, one overnight venue; the night of **23 hours** is the exchanges' own trading. Prices and volume at night differ between the two.
 - A [Pine script](/pine/using-scripts) on such a chart sees the same bars. `syminfo.session` reads `extended`, `24h` or `23h`, and daily and longer requests are the regular session's.
-- A script alert keeps the session it was created on. Switch the chart to other hours and the alert list reads **Other session on chart**; the alert runs again when you switch back.
+- A [script alert](/alerts/script-alerts) keeps its own session. To monitor different trading hours, edit the alert in the Alerts window.
 - A day starts with the session: with **24 hours** at 20:00 the evening before. Event markers for dividends, splits and earnings sit on the bar they belong to, before the open or after the close included.
 - Session statistics count 09:30 to 16:00 only. On bars longer than 30 minutes they ask for the regular session.
 

@@ -30,9 +30,9 @@ Tiingo needs a token in **Settings ▸ Tiingo**, and its free plan allows only s
 
 Check that the alert is **Active**, not **Paused**, and that **Price Alert Delivery** is on in **Settings ▸ Notifications**. An alert fires when the price crosses your level, not when it already sits beyond it. DegenView can only check while it is running, except on macOS with the background agent. See [Delivery](/alerts/delivery) and [Price alerts](/alerts/price-alerts).
 
-## My script alert is paused
+## My script alert did not fire
 
-Editing a script pauses its alerts until you re-arm them. Open the Alerts window, go to **Scripts**, and re-arm it. A script alert also fires only while a chart shows the same symbol and timeframe with its live feed running. See [Script alerts](/alerts/script-alerts).
+Open **Scripts** in the Alerts window and check its status. Resume a paused alert, review one marked **Review required**, or open an expired alert to choose a new expiration. If it is waiting for data, check the market and data source. If an alert still runs the source it was created with, choose **Update Script…** to use the saved source. On macOS, check the background agent if you expect alerts while DegenView is closed. See [Script alerts](/alerts/script-alerts).
 
 ## My API keys are not saved on Windows
 

@@ -1,43 +1,34 @@
 # Alerts center
 
-The Alerts window lists every price alert and script alert in one place. Use it to review what fired and to pause, edit or delete alerts.
+The Alerts window brings price alerts, script alerts and their trigger history together.
 
 ## Open it
 
-Click the bell in the tool sidebar (**View Price Alerts**). A red count on the bell shows alerts that fired since you last looked. The Alerts center opens in its own window.
-
-![The Alerts window](/images/alerts/alerts-window.png)
+Click the bell in the tool sidebar (**View Price Alerts**). A red count on the bell shows alerts that fired since you last looked. Use **Create Script Alert** to set up a [script alert](/alerts/script-alerts) from the window. To create a [price alert](/alerts/price-alerts), use the bell on a chart.
 
 ## Tabs
 
 | Tab | What it shows |
 | --- | --- |
-| **Active** | Alerts that are watching the market |
-| **Triggered** | Once-only alerts that fired and are waiting to be re-enabled |
+| **All** | Every price and script alert |
+| **Active** | Alerts set to monitor a market, including alerts waiting for data |
+| **Triggered** | Once-only alerts that fired and can be re-enabled |
 | **Paused** | Alerts you switched off |
-| **All** | Every price alert |
-| **History** | Every time an alert fired |
-| **Scripts** | Alerts from your Pine scripts, see [Script alerts](/alerts/script-alerts) |
+| **Scripts** | All script alerts, including expired alerts and alerts that need review |
+| **History** | Recorded triggers for price and script alerts |
 
 Type in **Search asset or name** to filter the current tab.
 
-A banner at the top tells you where alerts run. **Background agent active** means alerts keep being checked when DegenView is closed. **Foreground evaluation only** means they are checked only while the app is open. **Notifications are turned off** has an **Open Settings** button. See [Delivery and webhooks](/alerts/delivery).
+On macOS, **Background agent active** or **Background monitoring available** means alerts can keep running after you quit. **Foreground evaluation only** means DegenView must stay open. See [Delivery and webhooks](/alerts/delivery).
 
 ## Alert cards
 
-Each card shows the asset, what the alert waits for, the current price, how far away it is, whether it fires once or every time, and how many webhooks it posts to. A badge shows its state, such as **Re-arming** (waiting for the price to move back across the level), **Waiting for data** or **Paused**.
+A price alert card shows its condition, current price and distance from the target. A script alert card shows its market, timeframe, selected condition and any problem with the script or market data. The card's menu has **Edit…**, **Pause** or **Resume**, **Duplicate** and **Delete…**. Script alerts also offer **Update Script…** when they have a saved script and **Open Chart** for their market.
 
-Open a card's menu for:
-
-- **Edit…**
-- **Pause**, **Resume** or **Re-enable**
-- **Duplicate**
-- **Delete…**, which asks first. Deleting an alert keeps its trigger history.
-
-With iCloud Sync on, the menu also has **Watch on This Mac** or **Stop Watching on This Mac**. See [iCloud Sync](/settings/icloud-sync).
+With iCloud Sync on, a price alert's menu also has **Watch on This Mac** or **Stop Watching on This Mac**. See [iCloud Sync](/settings/icloud-sync).
 
 ## History
 
-**History** logs each time an alert fired, with its target and how many webhook posts were delivered, for example "Webhooks 2/3 delivered". **Clear History** removes every logged trigger, not only the ones matching your search, and keeps your alerts.
+**History** shows when alerts fired. Script entries include the message and desktop notification status. Where webhooks were sent, the entry shows how many posts reached their endpoints.
 
-To make a new alert, use the bell on a chart. See [Price alerts](/alerts/price-alerts).
+Use **Clear History** to remove all trigger entries, including ones hidden by the current search. Deleting an alert keeps its trigger history.

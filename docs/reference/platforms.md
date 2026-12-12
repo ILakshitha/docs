@@ -27,7 +27,7 @@ The macOS build is for Apple Silicon only. Windows and Linux builds exist for bo
 
 ## Linux notes
 
-- There are no desktop notifications, no background agent and no iCloud Sync. Alerts show as banners inside DegenView, and only while it runs.
+- Alerts are monitored while DegenView is open. Price and script alerts can show in-app banners and send webhooks. Desktop notifications, the background agent and iCloud Sync are macOS features.
 - File choosers use the system's file chooser portal. If none is available, the dialog may fail to appear, and it looks like you cancelled.
 - Window corners are rounded only on Wayland or an X11 session with a compositor. On Wayland you cannot drop a tab on another window. See [Tabs and windows](/workspace/tabs-windows).
 
@@ -37,7 +37,7 @@ The Flatpak is sandboxed: it has network, display and graphics access, but no ac
 
 ## Only on macOS
 
-- Notifications through Notification Center, with sound, and the background agent that keeps price alerts running after you quit. See [Delivery](/alerts/delivery).
+- Notifications through Notification Center, with sound, and the background agent that keeps price and script alerts running after you quit. See [Delivery](/alerts/delivery).
 - iCloud Sync. See [iCloud Sync](/settings/icloud-sync).
 - **Export…** of a script from Pine Studio.
 - The menu bar with **Merge All Windows**.

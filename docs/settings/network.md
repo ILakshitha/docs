@@ -51,7 +51,7 @@ Not covered:
 - [iCloud Sync](/settings/icloud-sync) uses the system's own networking and proxy handling.
 - PAC scripts and per-host proxy rules beyond the list above.
 
-On macOS, the background agent that keeps [price alerts](/alerts/delivery) running picks up a change within a few seconds.
+On macOS, the [background alert agent](/alerts/delivery#background-agent-macos) picks up a change within a few seconds.
 
 ::: info Not tried everywhere
 The proxy support has been tested against simulated proxies. It has not yet been tried with a real Windows system proxy or a VPN client end to end. If a chart stays empty behind a proxy, see [Troubleshooting](/reference/troubleshooting#data-does-not-load-behind-a-proxy-or-vpn).
