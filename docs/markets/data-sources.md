@@ -107,7 +107,7 @@ DegenView never sees your Alpaca password. It keeps a sign-in token in the Keych
 
 **API keys**
 
-They sit in a folded **API credentials** row under the sign-in. Click it to open the fields; it says **Keys saved** at its right edge when you have saved keys.
+They sit in the **Use API keys** card under the sign-in, closed until you open it. It says **Keys saved** at its right edge when you have saved keys, and holds the steps for getting them, the fields, **Test Connection** and **Remove Keys**.
 
 1. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
 2. Paste **API Key ID** and **Secret Key**. They save as you type, and the badge changes to **Keys saved**.
