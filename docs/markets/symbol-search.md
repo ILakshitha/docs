@@ -152,12 +152,16 @@ A watchlist imports one as `YAHOO:GC=F`.
 Yahoo Finance and Alpaca list options on US stocks and ETFs. Yahoo Finance needs no key; Alpaca needs [your keys](/markets/data-sources#set-up-alpaca-for-stocks-optional). Open the search and choose the **Options** tab.
 
 1. Pick a stock or ETF: one of the popular rows, or type a ticker or company name. **Return** shows its options. The row you pick says which source the options come from: the popular rows are Yahoo Finance's unless you choose Alpaca in the pull-down at the right of the tabs.
-2. The pull-down at the right of the tabs sets the **expiry date**; **Calls** and **Puts** sit above the table. Type a number to filter the strikes. The shaded rows are in the money.
-3. Highlight a contract and press **Return** to put it on the chart, or **+** to add it as a new one. **Esc** goes back to the stock.
+2. The pull-down at the right of the tabs sets the **expiry date**; each date says how long is left, and the bar above the table says it for the date on screen ("Expires in 5 days"). The table lists one row per strike, the **Calls** at the left of the strike and the **Puts** at the right. Type a number to filter the strikes. The shaded halves are in the money, and a line across the table marks the stock's price.
+3. Move over a call or a put to choose it: its figures appear in the panel at the right. Press **Return** to put it on the chart, or **+** to add it as a new one. **←** and **→** switch between the call and the put of a strike. **Esc** goes back to the stock.
 
-![The Options tab showing the chain of a stock, with expiry date, calls and puts](/images/markets/symbol-picker-options.png)
+![The Options tab showing the chain of a stock, with calls and puts either side of the strikes](/images/markets/symbol-picker-options.png)
 
-The table shows each strike's last price, bid, ask, volume, open interest and implied volatility (**IV**). A narrow window leaves some columns out. Before the market opens Yahoo has no bid or ask, so those and **IV** are empty, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes. It sends **IV** for only some contracts, so many rows have none.
+The sheet grows wider while a chain is open. Each side shows, from the outside in, **Delta**, **Breakeven**, **IV** (implied volatility), **Theo price**, **Last**, **Bid × Ask**, **Distance** (how far the strike is from the stock's price), **Volume** and **Open int.** A narrow window leaves some columns out, the less useful first; the panel at the right lists the chosen contract's figures whatever the width. Under the volume is the volume divided by the open interest, and a bar under the open interest shows its share of the largest on that date.
+
+**Delta**, **Theo price** and **Breakeven** are worked out by DegenView, since neither source sends them. It uses the Black–Scholes model with the contract's **IV**, the stock's price and the time left until the market closes on the expiry date (counted from the last close while the market is shut), assuming a 4% interest rate and no dividends. The **Theo price** is the model's price for the contract, **Breakeven** is the strike plus it for a call and minus it for a put, and they are empty for a contract with no **IV**. Other platforms assume other rates and work out their volatility their own way, so their figures differ a little.
+
+The **IV** shown is the one the middle of the bid and ask implies, the same model and time as the figures above, so it follows the prices in the row. A contract with no usable bid and ask (none, or a crossed pair) shows its source's own **IV** when it sends one. Before the market opens Yahoo has no bid or ask, so those are empty, many rows have no **IV**, and open interest may read 0. Alpaca's figures come from its free indicative feed: its bid and ask are estimates, not the exchanges' own quotes.
 
 A contract is a market like any other: it can go on a chart, a [watchlist](/markets/watchlists) or a [price alert](/alerts/price-alerts). It is named by its option symbol, `AAPL261218C00200000` for the Apple call with a 200 strike that expires on December 18, 2026. Opening the search on its chart shows its chain again.
 
@@ -165,7 +169,7 @@ A contract is a market like any other: it can go on a chart, a [watchlist](/mark
 - From Yahoo Finance, intraday candles reach back about 30 days and daily candles to the contract's first trade. Alpaca's option history starts in February 2024. A contract that rarely trades has gaps, and may have no intraday candles at all.
 - A [paper account](/trading/paper-trading) trades whole contracts of 100 shares. It does not settle a position when the contract expires, so close it yourself.
 - A contract cannot be added to a [portfolio](/portfolio/transactions), and has no company events or pre and post market price.
-- Greeks are not shown, and options on indices and on markets outside the US are not listed.
+- **Delta** is the only greek shown, and options on indices and on markets outside the US are not listed.
 
 ## Delayed prices
 
