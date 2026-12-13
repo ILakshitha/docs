@@ -113,7 +113,7 @@ They sit in the **Use API keys** card under the sign-in, closed until you open i
 2. Paste **API Key ID** and **Secret Key**. They save as you type, and the badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
 
-You can use both. While you are signed in, the sign-in is used and your saved keys stay as they are. Sign out and the keys are used again. Dividends and splits on a stock chart, and live trading in **Settings ▸ Brokers**, still use API keys.
+You can use both. While you are signed in, the sign-in is used and your saved keys stay as they are. Sign out and the keys are used again. Dividends and splits on a stock chart use the same login: the sign-in while you are signed in, otherwise your keys.
 
 ![The Alpaca settings page](/images/settings/alpaca.png)
 

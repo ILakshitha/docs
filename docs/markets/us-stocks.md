@@ -4,7 +4,7 @@ For US stocks and ETFs charted through Alpaca, DegenView can mark company events
 
 ## What you need
 
-- [Alpaca keys](/markets/data-sources#set-up-alpaca-for-stocks), for dividends, splits and prices.
+- [An Alpaca sign-in or keys](/markets/data-sources#set-up-alpaca-for-stocks), for dividends, splits and prices.
 - Your email address under **Settings ▸ SEC EDGAR**, for earnings, statements and filings. The SEC asks automated requests to say who to write to. DegenView sends the address to sec.gov with each request and nowhere else, and keeps it on this computer. No account or key is needed. Until it is saved, nothing is asked of the SEC.
 
 ## Events on the chart
