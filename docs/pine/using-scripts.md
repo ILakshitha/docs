@@ -42,6 +42,14 @@ The popover grows with the window, so a script with many inputs needs little scr
 
 ![The Inputs page with Compact turned on](/images/pine/popover-compact.png)
 
+### Apply as you go, move it, or dock it
+
+By default the script reruns only when you click **Apply**. Turn on **Auto apply** at the bottom of the popover and each edit reaches the chart as you make it; the buttons become a single **Close**. DegenView remembers the choice on this computer.
+
+Drag the popover by its title to move it away from the chart. Once moved it points at nothing and stays open when you click elsewhere, until you press Esc or its **✕**.
+
+The pin next to the title docks the settings as a panel beside the charts, as TradingView does. A docked panel always applies edits as you make them, and when you open another script's **Settings…** it switches to that script. Drag its left edge to resize it; click the pin again to undock.
+
 ## Set inputs by clicking the chart
 
 Some scripts, such as a fixed range or an anchored study, mark time or price inputs with `confirm = true`. Adding one asks you to click each point on the chart; the message at the bottom says which. If the script has other inputs marked `confirm`, a **Confirm Inputs** sheet follows, and the script starts after it. Pressing Esc while picking removes the script again; during **Reset points…** it keeps the old values.
