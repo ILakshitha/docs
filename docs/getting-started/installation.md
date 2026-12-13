@@ -61,7 +61,7 @@ DegenView opens an empty tab with a search box. Click it, type a symbol such as 
 
 - **The Setup Assistant** opens on top of it the first time. It walks you through the optional keys and accounts, and you can close it at once. See [Setup Assistant](/getting-started/setup-assistant).
 - **Crypto and prediction markets** need no account or key.
-- **US stocks** need a free Alpaca account and API keys. See [Data sources & API keys](/markets/data-sources).
+- **US stocks** need a free Alpaca account: sign in with it, or use API keys. See [Data sources & API keys](/markets/data-sources).
 - **Settings** open with `⌘,` on macOS and `Ctrl+,` on Windows and Linux. See [Settings reference](/settings/reference).
 
 ## Updating
