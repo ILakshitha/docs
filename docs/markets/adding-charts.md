@@ -42,15 +42,27 @@ To point an existing chart at another market, use the symbol button at the left 
 The timeframe button in the toolbar applies to every chart in that tab. Click it to open the picker:
 
 - Choose a length under **Seconds**, **Minutes**, **Hours** or **Days and up**.
-- Or type any other, such as `22m`, `3h` or `2D`, and press Return. Shift+Return also pins it to the picker.
+- Or type any other, such as `22m`, `3h` or `2D`, and press Return. Shift+Return also adds it to the picker.
 
 Not every data source can draw every length. The picker warns when the charts on the tab cannot.
 
-![The timeframe picker with 1h and 4h starred and shown in the toolbar](/images/markets/timeframe-picker.png)
+![The timeframe picker with 15m, 1h and 1D starred and shown in the toolbar](/images/markets/timeframe-picker.png)
 
 ### Favorite timeframes
 
-Click the star on a timeframe to get a button for it next to the timeframe button. Click the star again to remove it. In a narrow window, favorite buttons are the first to be left out.
+Click the star on a timeframe to get a button for it in the toolbar. Once you have favorites, the toolbar shows only them, with the current timeframe highlighted, followed by an arrow that opens the picker. Click the star again to remove it. The star appears when you point at a timeframe. A timeframe you typed gets its star in the **Chart 22m** row, which adds it to the picker and to the toolbar in one click. In a narrow window, favorite buttons are the first to be left out.
+
+### Customize the list
+
+Click **Customize** at the top right of the picker to open the sidebar, and **Done** to close it.
+
+- Every timeframe, the built-in ones too, gets a cross. Click it to take the timeframe out of the picker (and off the toolbar). A removed timeframe stays in the grid, dimmed, with a plus to bring it back. **Restore removed defaults** brings them all back.
+- Under **New timeframe**, enter a number, choose a unit (seconds, minutes, hours, days, weeks or months) and click **Add timeframe**. **Add to favorites** also puts it in the toolbar. You can also type the unit in the number field, such as `22m`, and press Return to add it.
+- **Custom timeframes** lists the ones you added, each with a star and a bin.
+
+You can also right-click a timeframe for **Add to favorites** and **Remove**.
+
+![The timeframe picker with the Customize sidebar open](/images/markets/timeframe-customize.png)
 
 ## Next steps
 
