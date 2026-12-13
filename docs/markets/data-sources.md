@@ -93,13 +93,27 @@ What to know:
 
 Binance, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo and Hyperliquid stream live candles. In newer builds Bitstamp streams trades to charts and watchlists. Coinbase, OKX, Kraken, Bybit (spot), Bitget, KuCoin, Gate.io, Bitvavo and Hyperliquid also stream prices to [watchlists](/markets/watchlists). Tiingo streams live forex prices, for charts and watchlists, and biquote streams prices to both. Every other provider is polled on a timer, more slowly for rate-limited ones. The [Liquidations and taker flow](/charts/liquidations-taker-flow) panel listens to public Binance and Bybit sockets for as long as it is open, with no key, and the [order book](/charts/order-book) to the focused chart's exchange (Binance, Bybit or Bitvavo). If a refresh fails, the chart keeps the last data and shows a pill such as **Couldn't refresh · showing the last result**. Background tabs and hidden windows pause their feeds.
 
-## Set up Alpaca for stocks (optional)
+## Set up Alpaca for stocks
 
-Stocks from Yahoo Finance need nothing. Add Alpaca keys if you prefer Alpaca's feed.
+Open **Settings ▸ Alpaca**. You can sign in with your Alpaca account or paste an API key.
 
-1. Open **Settings ▸ Alpaca** (or the Alpaca step of the [Setup Assistant](/getting-started/setup-assistant)). The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
-2. Paste **API Key ID** and **Secret Key**, then click **Save**. The badge changes to **Keys saved**.
+**Sign in with Alpaca**
+
+1. Click **Connect with Alpaca**. DegenView shows what you are authorizing.
+2. Click **Continue to Alpaca**. Your browser opens Alpaca, where you approve DegenView.
+3. Return to DegenView. The badge says **Signed in**, and stock charts load.
+
+DegenView never sees your Alpaca password. It keeps a sign-in token in the Keychain (Secret Service on Linux, Credential Manager on Windows) and checks that the token works for market data before it saves it. **Sign Out** removes the token from your computer; to take DegenView's access away at Alpaca, remove it under Connected Apps in [Alpaca Connect](https://app.alpaca.markets/connect).
+
+**API keys**
+
+They sit in a folded **API credentials** row under the sign-in. Click it to open the fields; it says **Keys saved** at its right edge when you have saved keys.
+
+1. The page walks you through **Getting your keys**: create a free account and generate a key in the API Keys section of the Alpaca dashboard.
+2. Paste **API Key ID** and **Secret Key**. They save as you type, and the badge changes to **Keys saved**.
 3. Use **Remove Keys** to delete them.
+
+You can use both. While you are signed in, the sign-in is used and your saved keys stay as they are. Sign out and the keys are used again. Dividends and splits on a stock chart, and live trading in **Settings ▸ Brokers**, still use API keys.
 
 ![The Alpaca settings page](/images/settings/alpaca.png)
 

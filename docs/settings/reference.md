@@ -14,7 +14,7 @@ Press ⌘, (Ctrl+, on Windows and Linux). On macOS you can also use **Settings�
 |---|---|
 | **Appearance** | Theme (**System**, **Light**, **Dark**), what tabs show, the interface language, the chart time zone and the daily change of crypto and forex markets. See [Appearance and themes](/workspace/appearance) and [Language](/workspace/language). |
 | **Pine Studio** | The look of the code editor: editor themes, font, size and line height. See [Writing scripts](/pine/writing-scripts). |
-| **Alpaca** | Your **API Key ID** and **Secret Key**. Optional: US stocks and ETFs also come from Yahoo Finance without keys. See [Data sources](/markets/data-sources). |
+| **Alpaca** | **Connect with Alpaca** to sign in, or your **API Key ID** and **Secret Key**. Optional: US stocks and ETFs also come from Yahoo Finance without keys. See [Data sources](/markets/data-sources). |
 | **Oanda** | Environment, **Account ID** and **Access Token** for Oanda forex. See [Forex](/markets/forex#oanda). |
 | **Tiingo** | Your Tiingo token, the background history download, and the size of the saved history with **Delete History…**. See [Forex](/markets/forex). |
 | **SEC EDGAR** | Your contact email, needed for company earnings, statements and filings. See [US stocks](/markets/us-stocks). |
