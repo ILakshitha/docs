@@ -20,6 +20,7 @@ The sheet opens with these choices:
 | **Currency** | The market's own (the default), or a conversion to USD, EUR, GBP, JPY or CHF |
 | **How often** | **Once** or **Every time** |
 | Note | Optional text |
+| **Sound alert** | Optional, plays a sound when this alert fires, see [Alert sounds](#alert-sounds) |
 | **Send to webhooks** | Optional, see [Delivery and webhooks](/alerts/delivery) |
 
 ![The price alert editor](/images/alerts/alert-editor.png)
@@ -40,6 +41,19 @@ An alert fires when the price **crosses** the level, from the far side to the ne
 - A market published late ([delayed prices](/markets/symbol-search#delayed-prices)) alerts late: the history, and `{{timenow}}` in a webhook, give when the alert fired, not when the price traded.
 
 An alert can only fire while DegenView is watching the market. A crossing that happens while the app is closed and no [background agent](/alerts/delivery) is running is not reported afterwards.
+
+## Alert sounds
+
+Turn on **Sound alert** in the sheet to play a sound when this alert fires. Once it is on, choose:
+
+- **Sound**: **Chime**, **Bell** or **Tick**. **Play** lets you hear the one selected.
+- **Repeat**: how many times it plays in a row: 1, 2, 3 or 5 times.
+
+![The sound options of the price alert editor](/images/alerts/alert-sound.png)
+
+The sound replaces the notification's own chime for that alert, so you hear it once. Alerts without **Sound alert** keep the notification's chime, as set by **Sound** in **Settings ▸ Notifications**. That switch is also the master one: with **Sound** off there, no alert plays a sound, whatever you chose in the sheet.
+
+Alerts that fire together play their sounds one after another, never on top of each other, and the same sound requested twice in a burst is heard once. On Windows and Linux the sound plays while DegenView is open, and on macOS the [background agent](/alerts/delivery) plays it after you quit. Duplicating an alert in the [Alerts center](/alerts/alerts-center) keeps its sound.
 
 ## Alert lines on the chart
 
