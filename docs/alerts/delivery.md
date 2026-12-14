@@ -1,6 +1,6 @@
 # Delivery, background and webhooks
 
-When an alert fires, DegenView can show a banner, play a sound, send a macOS notification and post to your own server. You set the first three in **Settings ▸ Notifications**, and webhooks in **Settings ▸ Webhooks**.
+When an alert fires, DegenView can show a banner, play a sound, send a macOS notification and post to your own server. You set the first three in **Settings ▸ Notifications**, and webhooks in **Settings ▸ Webhooks**. Each price alert can also pick its own [sound](/alerts/price-alerts#alert-sounds).
 
 ## Notifications
 
@@ -9,7 +9,7 @@ When an alert fires, DegenView can show a banner, play a sound, send a macOS not
 | Switch | What it does |
 | --- | --- |
 | **Price Alert Delivery** | Turns price alert monitoring and delivery on or off, and controls desktop delivery for script alerts |
-| **Sound** | Plays an alert sound with a notification |
+| **Sound** | Plays a sound when an alert is delivered: the notification's chime, or the sound you chose for that alert. Turn it off to silence every alert |
 | **In-App Banners** | Shows price and script alert banners while DegenView is open |
 | **macOS Notifications** | Sends alerts through Notification Center, even in the background (macOS only) |
 
@@ -22,7 +22,7 @@ On macOS, the background agent keeps price and script alerts running, including 
 If the status says **Needs approval in Login Items**, switch DegenView on in System Settings. **Foreground only** means the agent is switched off. **Agent not embedded** means this build has none.
 
 ::: warning Windows and Linux
-Keep DegenView open to monitor alerts on Windows or Linux. Both types of alert can show in-app banners and send webhooks. Recorded triggers appear in **History**. Desktop notifications and sound are available on macOS.
+Keep DegenView open to monitor alerts on Windows or Linux. Both types of alert can show in-app banners and send webhooks, and a price alert can play its sound. Recorded triggers appear in **History**. Desktop notifications are available on macOS.
 :::
 
 ## Webhooks

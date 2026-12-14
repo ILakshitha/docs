@@ -10,7 +10,8 @@ DegenView runs on macOS, Windows and Linux, and on Linux also as a Flatpak. Most
 | Window and tabs | Own tab strip, system window buttons, menu bar | Own tab strip and title bar, no menu bar | Own tab strip and title bar, no menu bar | Same as Linux |
 | Shortcut key | ⌘ | Ctrl | Ctrl | Ctrl |
 | Secret storage (API keys) | Keychain | Credential Manager | Secret Service | App-private store |
-| Desktop notifications and sound | Yes | No | No | No |
+| Desktop notifications | Yes | No | No | No |
+| Price alert sounds | Yes | Yes | Yes, needs `pw-play`, `paplay` or `aplay` | Yes |
 | Alerts while the app is closed | Yes, with the background agent | No | No | No |
 | iCloud Sync | Some builds | No | No | No |
 | Self-update | Yes, from Applications | Yes, if the folder is yours | Yes, if the folder is yours | No |
@@ -27,17 +28,17 @@ The macOS build is for Apple Silicon only. Windows and Linux builds exist for bo
 
 ## Linux notes
 
-- Alerts are monitored while DegenView is open. Price and script alerts can show in-app banners and send webhooks. Desktop notifications, the background agent and iCloud Sync are macOS features.
+- Alerts are monitored while DegenView is open. Price and script alerts can show in-app banners and send webhooks, and a price alert can play a [sound](/alerts/price-alerts#alert-sounds) if `pw-play`, `paplay` or `aplay` is installed (the first one found is used). Desktop notifications, the background agent and iCloud Sync are macOS features.
 - File choosers use the system's file chooser portal. If none is available, the dialog may fail to appear, and it looks like you cancelled.
 - Window corners are rounded only on Wayland or an X11 session with a compositor. On Wayland you cannot drop a tab on another window. See [Tabs and windows](/workspace/tabs-windows).
 
 ## Flatpak notes
 
-The Flatpak is sandboxed: it has network, display and graphics access, but no access to your files except through the file chooser. Keys are kept in an app-private store. It cannot replace itself: update it with `flatpak update` if you added the DegenView repository, or download each new `.flatpak` from the release page if you installed a file. See [Installation](/getting-started/installation#with-flatpak) and [Updates](/settings/updates).
+The Flatpak is sandboxed: it has network, display and graphics access, but no access to your files except through the file chooser. Keys are kept in an app-private store. It cannot replace itself: update it with `flatpak update` if you added the DegenView repository, or download each new `.flatpak` from the release page if you installed a file. See [Installation](/getting-started/installation#with-flatpak) and [Updates](/settings/updates). It is given access to the sound server, which is what alert sounds use.
 
 ## Only on macOS
 
-- Notifications through Notification Center, with sound, and the background agent that keeps price and script alerts running after you quit. See [Delivery](/alerts/delivery).
+- Notifications through Notification Center, and the background agent that keeps price and script alerts running after you quit. See [Delivery](/alerts/delivery).
 - iCloud Sync. See [iCloud Sync](/settings/icloud-sync).
 - **Export…** of a script from Pine Studio.
 - The menu bar with **Merge All Windows**.
