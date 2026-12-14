@@ -44,7 +44,7 @@ An alert can only fire while DegenView is watching the market. A crossing that h
 
 ## Alert sounds
 
-Turn on **Sound alert** in the sheet to play a sound when this alert fires. Once it is on, choose:
+Turn on **Sound alert** in the sheet to play a sound when this alert fires. Click the card to fold its options away or show them again; folded, it says what is chosen. Once it is on, choose:
 
 - **Sound**: **Chime**, **Bell** or **Tick**. **Play** lets you hear the one selected.
 - **Repeat**: how many times it plays in a row: 1, 2, 3 or 5 times.
