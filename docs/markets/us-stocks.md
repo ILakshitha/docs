@@ -42,6 +42,7 @@ With a US stock selected, the panel under the [watchlist](/markets/watchlists) s
 ## Stock candles
 
 - Candles are adjusted for splits only, not for dividends.
+- On Yahoo Finance, 1h, 2h and 4h charts of a stock reach back about two years, from 09:30 New York as on TradingView. Charts that show pre and post market, and Toronto and European listings, build their hours from 30 minutes and reach back about 59 days. Volume of an hour older than 59 days can be short for a thinly traded stock.
 - On US half days, nothing after the 1 p.m. close is drawn or counted.
 - Before the market opens, the day change is measured from the last close.
 - Times before the first or after the last candle skip nights and weekends.
