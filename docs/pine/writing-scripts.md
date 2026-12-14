@@ -22,7 +22,7 @@ Click the script's name in the toolbar, or press ⌃⌘S (Ctrl+B), to open the p
 - The [bundled indicators](/charts/indicators#the-built-in-indicators) are listed too. They are read only, so **Edit a copy** saves a copy among your scripts and opens it. While you have not changed that copy, the button reads **Open your copy**.
 - The star adds a script to **Favorites**; press F to do the same.
 
-Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Show in Finder**, **Export…**, **Add to Chart**, **Create Alert** and **Delete**. Delete asks first, then moves the file to the Trash (on Windows and Linux, a Trash folder inside DegenView's data folder). **Export…** works on macOS only. **Add to Chart** and **Create Alert** are not offered for libraries.
+Right-click a script of yours for **Favorite**, **Rename**, **Duplicate**, **Show in Finder**, **Export…**, **Add to Chart**, **Create Alert** and **Delete**. Delete asks first, then moves the file to the Trash (on Windows and Linux, a Trash folder inside DegenView's data folder). **Export…** works on macOS only. **Add to Chart** and **Create Alert** are not offered for libraries. See [Script alerts](/alerts/script-alerts) to monitor signals from the saved script or the code in the editor.
 
 ## The editor
 

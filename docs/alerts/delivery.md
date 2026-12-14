@@ -8,23 +8,21 @@ When an alert fires, DegenView can show a banner, play a sound, send a macOS not
 
 | Switch | What it does |
 | --- | --- |
-| **Price Alert Delivery** | Turns checking and delivering price alerts on or off |
+| **Price Alert Delivery** | Turns price alert monitoring and delivery on or off, and controls desktop delivery for script alerts |
 | **Sound** | Plays an alert sound with a notification |
-| **In-App Banners** | Shows a banner at the top of the window while DegenView is open |
+| **In-App Banners** | Shows price and script alert banners while DegenView is open |
 | **macOS Notifications** | Sends alerts through Notification Center, even in the background (macOS only) |
 
-A banner goes away after six seconds, or when you click its ✕. A newer price alert replaces an older one. Banners are for price alerts only. Script alerts use a macOS notification and webhooks.
+An alert banner goes away after six seconds or when you click its ✕. A newer banner replaces the current one. Script alerts can send macOS notifications and webhooks, and their triggers appear in **History** in the [Alerts window](/alerts/alerts-center).
 
 ## Background agent (macOS)
 
-On macOS, the signed release embeds a small agent. It keeps price alerts, notifications and price-alert webhooks working **after you quit DegenView**. The **Background agent** section of the page shows its status, notification permission and last heartbeat, with **Retry Registration**, **Login Items Settings** and **Notification Settings** buttons.
+On macOS, the background agent keeps price and script alerts running, including notifications and webhooks, **after you quit DegenView**. The **Background agent** section of the page shows its status, notification permission and last heartbeat, with **Retry Registration**, **Login Items Settings** and **Notification Settings** buttons.
 
 If the status says **Needs approval in Login Items**, switch DegenView on in System Settings. **Foreground only** means the agent is switched off. **Agent not embedded** means this build has none.
 
-Script alerts are never run by the agent. They need DegenView open. See [Script alerts](/alerts/script-alerts).
-
 ::: warning Windows and Linux
-Desktop notifications, sound and the background agent exist only on macOS. Elsewhere, price alerts show as in-app banners and are checked only while DegenView is open, and script alerts reach you only through webhooks. The **Sound** switch is shown but does not play anything.
+Keep DegenView open to monitor alerts on Windows or Linux. Both types of alert can show in-app banners and send webhooks. Recorded triggers appear in **History**. Desktop notifications and sound are available on macOS.
 :::
 
 ## Webhooks
@@ -39,7 +37,7 @@ A webhook posts an alert's message to a web address you choose, for example a ch
 4. Turn on **Enabled**, then click **Add Webhook**.
 5. Click **Test** on the row to send a test message.
 
-In a price alert's sheet, use **Send to webhooks** to choose which endpoints it posts to. Script alerts have a **Webhooks…** option on their card. Turning an endpoint off pauses it for every alert.
+In the alert editor, use **Send to webhooks** to choose which endpoints receive the alert. Turning an endpoint off pauses sends to that endpoint for every alert.
 
 ### Message
 

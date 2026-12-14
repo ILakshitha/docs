@@ -25,6 +25,7 @@ Each script on a chart gets a row in the [legend](/charts/indicators#the-legend)
 | **Hide** / **Show** | Hides or shows the script on this chart. |
 | **Settings…** | Opens the inputs and style popover. |
 | **Pine logs** | Opens the script's log messages on the chart. |
+| **Create Alert** | Opens the script alert editor with this chart's market and the script's inputs. |
 | **Reset points…** | For scripts with time or price inputs: click them on the chart again. |
 | **Remove** | Takes the script off this chart. |
 
@@ -74,4 +75,4 @@ A strategy places simulated trades on the chart's bars. Its results appear in **
 
 ## Alerts
 
-To get notified when a script fires, see [Script alerts](/alerts/script-alerts).
+Choose **Create Alert** from the script's legend menu to monitor its signals. The alert keeps the script and chart settings you save in its editor. See [Script alerts](/alerts/script-alerts).
