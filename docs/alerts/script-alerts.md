@@ -8,7 +8,7 @@ You can start from a chart, Pine Studio or the Alerts window.
 
 - **On a chart.** Open **More** on the script's legend row and choose **Create Alert**. The sheet starts with the chart's market and the applied script's inputs.
 - **In Pine Studio.** Choose **Create Alert** from the script's menu. You can use the current code in the editor, including unsaved edits that compile.
-- **In the Alerts window.** Click **Create Script Alert**, then choose a script from the library.
+- **In the Alerts window.** Click **Create Script Alert**, then choose a script from the library. The editor opens in its own window over the Alerts window, which waits until you save or cancel. Editing an alert opens it the same way.
 
 1. Click the symbol to change markets. Pick a **Timeframe** or choose **Custom** and type an interval such as `22m`.
 2. Select a **Condition**. If the script offers one condition, the sheet selects it for you.
