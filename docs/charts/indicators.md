@@ -73,13 +73,22 @@ Hover a row for its buttons:
 - **Remove** takes it off the chart.
 - **More** opens a menu: also **Visual order**, **EMA period**, **Reset points…**, **Pine logs** and **Object tree**, where they apply.
 
-Click a row to select the indicator and double-click it to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
+Click a row, or one of the indicator's lines on the chart, to select the indicator, and double-click the row to open its settings. A selected script's [times and prices](/pine/using-scripts#set-inputs-by-clicking-the-chart) can be dragged on the chart.
 
 The small arrow under the price chart's rows folds the whole legend away, on every pane. Folded, it shows how many rows the price chart has, when there is more than one. With no row on the price chart there is no arrow, and the panes' rows stay visible.
 
-You can also remove an indicator where it is drawn: middle click one of its lines, marks, labels or columns, on the price chart or in its own pane. Backgrounds, shaded areas between lines and tables do not count, and a drawing on top is deleted first. ⌘Z (Ctrl+Z on Windows and Linux) brings the indicator back.
+You can also remove an indicator where it is drawn: middle click one of its lines, marks, labels or columns, on the price chart or in its own pane. Backgrounds, shaded areas between lines and tables do not count, a drawing on top is deleted first, and a line hidden behind a candle cannot be reached there. ⌘Z (Ctrl+Z on Windows and Linux) brings the indicator back.
 
 Right-click a row to choose what is written: **Chart values**, **Bar change values**, **Indicator titles**, **Indicator inputs** and **Indicator values**. The same switches are on the **Status line** tab of the chart settings. Inputs follow the names: while **Indicator titles** is off, **Indicator inputs** is greyed out.
+
+## In front of or behind the candles
+
+Indicators on the price chart are drawn behind the candles, so they do not cover the price.
+
+- **Point** at an indicator's line, mark or box to bring the whole indicator to the front. It goes back when you move away. Pointing at a candle does the same for the candles.
+- **Click** it to select it. A selected indicator stays in front until you click somewhere else or press Esc.
+
+A [Pine script](/pine/using-scripts) can ask to be drawn in front with `behind_chart = false`, and you can change the order yourself: open **More** on the script's row and choose **Bring to front** or **Send behind chart** under **Visual order**. Tables and a strategy's trade markers are always in front.
 
 ## Panes
 
