@@ -83,6 +83,5 @@ For other private names, such as a company's `corp.example.com`, list them under
 ### What it does not cover
 
 - While a proxy is in use, the proxy looks up the names, not DegenView.
-- Live trading requests still use your system's DNS.
 - [iCloud Sync](/settings/icloud-sync) uses the system's own networking.
 - DNS over HTTPS hides your lookups, not your connections: your network can still see which servers you connect to. It is not a VPN.
