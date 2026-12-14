@@ -12,6 +12,7 @@ Live trading is new. DegenView checks every order before it is sent and asks bef
 | --- | --- | --- |
 | **Coinbase** | Spot markets on Coinbase Advanced Trade | Orders are placed in the portfolio the API key belongs to. Futures, perpetuals and equities are not supported. |
 | **Binance** | Spot markets on Binance.com | Binance.US, margin, futures and options are not supported. Orders cannot be edited in place: cancel and place a new one. |
+| **OKX** (experimental) | Spot markets on OKX | Only accounts registered on the global okx.com work: accounts registered in the US or the EEA use other servers. Futures, margin, options and stop orders are not supported; only limit orders are edited in place. OKX has no test-order endpoint, so the preview of an order is an estimate. It has not been tried with a real key yet, so its card carries an **Experimental** chip: start with a key that can only read, then a small post-only limit order far from the market. |
 | **Kraken** (experimental) | Spot markets on Kraken | Futures, margin, Earn and tokenized stocks are not supported. Only limit orders are edited in place. It has not been tried with a real key yet, so its card carries an **Experimental** chip: start with a key that can only read, then a small limit order far from the market. |
 
 More brokers can be added without changing how any of this works.
@@ -20,11 +21,11 @@ More brokers can be added without changing how any of this works.
 
 Open **Settings ▸ Brokers**. Each broker has a card with the steps for creating an API key at the broker. In short:
 
-1. Create a key at the broker (for Coinbase, for the portfolio you want to trade; for Binance, a **System generated (HMAC)** key, the other types are not supported; for Kraken, a key with **WebSocket interface** switched on, which DegenView needs to follow an order live).
+1. Create a key at the broker (for Coinbase, for the portfolio you want to trade; for Binance, a **System generated (HMAC)** key, the other types are not supported; for Kraken, a key with **WebSocket interface** switched on, which DegenView needs to follow an order live; for OKX, a trading key, not a demo key, with a passphrase you choose and keep).
 2. Give it permission to read, and to trade only if you want to place orders from DegenView.
 3. **Do not give it permission to transfer or withdraw.** DegenView never moves funds, and a key that can is a risk you do not need. If you connect one anyway, DegenView warns you.
-4. On Binance and Kraken, also restrict the key to your computer's public IP address, so the broker refuses it anywhere else.
-5. Paste what the card asks for (Coinbase: the key name and the private key; Binance: the API key and the secret key; Kraken: the API key and the private key), then click **Connect**.
+4. On Binance, Kraken and OKX, also restrict the key to your computer's public IP address, so the broker refuses it anywhere else.
+5. Paste what the card asks for (Coinbase: the key name and the private key; Binance: the API key and the secret key; Kraken: the API key and the private key; OKX: the API key, the secret key and the passphrase), then click **Connect**.
 
 ![Settings ▸ Brokers](/images/trading/live-settings.png)
 
@@ -51,7 +52,7 @@ Everything here is what the broker last told DegenView, shared by every window. 
 
 ## Place an order
 
-Click **New order** (or **BUY** / **SELL** on a chart, or right-click a chart) to open the ticket. The ticket is for the market of the chart you are looking at, and only a chart whose data comes from the broker can be traded on it: a Coinbase chart for Coinbase, a Binance chart for Binance, a Kraken chart for Kraken. DegenView never trades a similar market for you.
+Click **New order** (or **BUY** / **SELL** on a chart, or right-click a chart) to open the ticket. The ticket is for the market of the chart you are looking at, and only a chart whose data comes from the broker can be traded on it: a Coinbase chart for Coinbase, a Binance chart for Binance, a Kraken chart for Kraken, an OKX chart for OKX. DegenView never trades a similar market for you.
 
 ![The live order ticket](/images/trading/live-ticket.png)
 
@@ -82,7 +83,7 @@ During a **replay**, live ordering is switched off (the buttons and menu entries
 
 ## Change or cancel an order
 
-The pencil on an order, or dragging its line, edits an **open limit or stop-limit order in place**, using the broker's own edit. It is previewed first, and you confirm it. It is not offered for anything the broker will not edit (Binance edits nothing in place, and Kraken edits limit orders only, so there you cancel and place a new order), and the reason is the tooltip. DegenView never edits by cancelling and placing a new order, because that could leave you exposed between the two steps.
+The pencil on an order, or dragging its line, edits an **open limit or stop-limit order in place**, using the broker's own edit. It is previewed first, and you confirm it. It is not offered for anything the broker will not edit (Binance edits nothing in place, and Kraken and OKX edit limit orders only, so there you cancel and place a new order), and the reason is the tooltip. DegenView never edits by cancelling and placing a new order, because that could leave you exposed between the two steps.
 
 ## Notifications
 
@@ -90,7 +91,7 @@ When an order is placed, partly filled, filled, cancelled, expired or rejected, 
 
 ## Limits
 
-* Only Coinbase, Binance and Kraken spot markets are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only) and stop-limit orders; Binance and Kraken also offer immediate-or-cancel. Brackets, TWAP, scaled orders and expiry dates are not offered.
+* Only Coinbase, Binance, Kraken and OKX spot markets are supported, with market, limit (good-til-cancelled or fill-or-kill, optionally post-only) and stop-limit orders; Binance, Kraken and OKX also offer immediate-or-cancel. Brackets, TWAP, scaled orders and expiry dates are not offered.
 * DegenView has no way to move funds, and never will through this feature.
 * You need to be online. Orders are not queued for later.
 * The amounts shown use `.` for decimals and `,` for thousands whatever your system language.
