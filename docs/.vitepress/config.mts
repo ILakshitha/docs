@@ -73,6 +73,7 @@ export default defineConfig({
           { text: 'Data sources & API keys', link: '/markets/data-sources' },
           { text: 'Your own data', link: '/markets/your-own-data' },
           { text: 'Send data from your programs', link: '/markets/push-data' },
+          { text: 'MetaTrader 5 prices', link: '/markets/metatrader' },
         ],
       },
       {
