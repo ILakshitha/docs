@@ -67,6 +67,10 @@ When you scroll back, the price axis and script panes fit what is on screen.
 
 Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**, **Scroll to the left**, **Scroll to the right** and **Reset chart view**. Like the time axis, they zoom around the newest bar. The scroll buttons stop at the newest bar; only dragging goes on into empty space. Show or hide them with the **Navigation** row in **Chart settings ▸ Canvas ▸ Buttons** (**Always visible**, **Visible on mouse over** or **Never visible**). They show on mouse over by default. Hiding them does not disable the wheel, the pinch or the trackpad.
 
+## Scroll to the most recent bar
+
+When you scroll back and the newest bar leaves the screen, a **»** button appears at the bottom right of the plot, in the row of the navigation buttons. Click it, or press ⌥⇧→ (Alt+Shift+→ on Windows and Linux), to jump back to the newest bar. The zoom and the price range stay as they are. It follows the same **Navigation** setting as the buttons above, and it moves away from a Pine table sitting in that corner.
+
 ## Older history
 
 Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, the Moscow Exchange, Oanda and Tiingo do this. Tiingo reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
