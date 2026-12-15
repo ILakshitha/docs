@@ -55,6 +55,15 @@ Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dol
 
 A [portfolio](/portfolio/overview) holds these listings in Canadian dollars and converts them to the currency it shows, which can be the Canadian dollar.
 
+## Saudi stocks
+
+Yahoo Finance lists shares and funds on the Saudi Exchange (Tadawul) under the suffix `.SR`, with no key: for example `2222.SR` (Saudi Aramco), `1120.SR` (Al Rajhi Bank) or `2010.SR` (SABIC). Search by company name or by the four-digit code, or type `TADAWUL:2222` as TradingView writes it.
+
+- Prices are in Saudi riyals.
+- The exchange trades Sunday to Thursday, 10:00 to 15:00 Riyadh time. Charts have no bars on Fridays and Saturdays, weekly candles start on Sunday as on TradingView, and a price reads as live only in those hours. The exchange's holidays are not taken into account.
+- Candles come in 1m, 5m, 15m, 30m and 1D; other lengths are built from them. Candles of 2, 3 or 4 hours are cut from midnight in Riyadh, not from the 10:00 open.
+- There is no pre or post market, no options, no company events or financials, and a [portfolio](/portfolio/overview) cannot hold them yet, because it cannot convert riyals.
+
 ## Russian shares and ETFs
 
 The Moscow Exchange (MOEX) lists the shares, depositary receipts and ETFs of its main board, with no key. They are under **Stocks**, **ETFs** and **All**, grouped as **Moscow Exchange**. Search by ticker or by company name, in Latin or Russian letters: `sber`, `gazprom` or `Сбербанк`. A watchlist imports one as `MOEX:SBER`.
