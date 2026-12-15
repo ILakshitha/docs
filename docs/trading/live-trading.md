@@ -12,7 +12,7 @@ Live trading is new. DegenView checks every order before it is sent and asks bef
 | --- | --- | --- |
 | **Coinbase** | Spot markets on Coinbase Advanced Trade | Orders are placed in the portfolio the API key belongs to. Futures, perpetuals and equities are not supported. |
 | **Binance** | Spot markets on Binance.com | Binance.US, margin, futures and options are not supported. Orders cannot be edited in place: cancel and place a new one. |
-| **OKX** (experimental) | Spot markets on OKX | Only accounts registered on the global okx.com work: accounts registered in the US or the EEA use other servers. Futures, margin, options and stop orders are not supported; only limit orders are edited in place. OKX has no test-order endpoint, so the preview of an order is an estimate. It has not been tried with a real key yet, so its card carries an **Experimental** chip: start with a key that can only read, then a small post-only limit order far from the market. |
+| **OKX** (experimental) | Spot markets on OKX | OKX runs a separate service for the US and Australia, one for the EEA and a global one, and a key works only on its own: choose your account's **region** when you connect. Futures, margin, options and stop orders are not supported; only limit orders are edited in place. OKX has no test-order endpoint, so the preview of an order is an estimate. It has not been tried with a real key yet, so its card carries an **Experimental** chip: start with a key that can only read, then a small post-only limit order far from the market. |
 | **Kraken** (experimental) | Spot markets on Kraken | Futures, margin, Earn and tokenized stocks are not supported. Only limit orders are edited in place. It has not been tried with a real key yet, so its card carries an **Experimental** chip: start with a key that can only read, then a small limit order far from the market. |
 
 More brokers can be added without changing how any of this works.
@@ -21,11 +21,11 @@ More brokers can be added without changing how any of this works.
 
 Open **Settings ▸ Brokers**. Each broker has a card with the steps for creating an API key at the broker. In short:
 
-1. Create a key at the broker (for Coinbase, for the portfolio you want to trade; for Binance, a **System generated (HMAC)** key, the other types are not supported; for Kraken, a key with **WebSocket interface** switched on, which DegenView needs to follow an order live; for OKX, a trading key, not a demo key, with a passphrase you choose and keep).
+1. Create a key at the broker (for Coinbase, for the portfolio you want to trade; for Binance, a **System generated (HMAC)** key, the other types are not supported; for Kraken, a key with **WebSocket interface** switched on, which DegenView needs to follow an order live; for OKX, a trading key, not a demo key, made on the OKX site your account was registered with, with a passphrase you choose and keep).
 2. Give it permission to read, and to trade only if you want to place orders from DegenView.
 3. **Do not give it permission to transfer or withdraw.** DegenView never moves funds, and a key that can is a risk you do not need. If you connect one anyway, DegenView warns you.
 4. On Binance, Kraken and OKX, also restrict the key to your computer's public IP address, so the broker refuses it anywhere else.
-5. Paste what the card asks for (Coinbase: the key name and the private key; Binance: the API key and the secret key; Kraken: the API key and the private key; OKX: the API key, the secret key and the passphrase), then click **Connect**.
+5. Paste what the card asks for (Coinbase: the key name and the private key; Binance: the API key and the secret key; Kraken: the API key and the private key; OKX: the API key, the secret key and the passphrase, and the region of your account), then click **Connect**.
 
 ![Settings ▸ Brokers](/images/trading/live-settings.png)
 
