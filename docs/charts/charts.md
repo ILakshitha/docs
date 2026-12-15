@@ -69,7 +69,7 @@ Five small buttons sit at the bottom left of the plot: **Zoom in**, **Zoom out**
 
 ## Older history
 
-Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, Oanda and Tiingo do this. Tiingo reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
+Scroll back toward the oldest bar and DegenView loads 1,000 more candles at a time, up to 100,000. Binance, Coinbase, OKX, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp (newer builds), Hyperliquid, Alpaca, the Moscow Exchange, Oanda and Tiingo do this. Tiingo reaches back to January 2020. Gate.io reaches back about 8,900 candles, Hyperliquid about 5,000, and Kraken has only its newest 720. DEXScreener does it on 1H only, and CoinGecko, prediction markets and CoinMarketCap do not.
 
 New live bars move the view only if the newest bar is on screen. If you are looking at older bars, they stay put.
 

@@ -22,7 +22,7 @@ Markets you picked before show up under **Recent**. Use **Clear**, or right-clic
 | Section | Notes |
 | --- | --- |
 | **Crypto** | Pairs and on-chain tokens. No key needed. |
-| **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys, and [Canadian listings](/markets/symbol-search#canadian-stocks-and-etfs) from Yahoo Finance: see [Data sources](/markets/data-sources). |
+| **Stocks** | US stocks and ETFs from Yahoo Finance, or from Alpaca with free keys, and [Canadian listings](/markets/symbol-search#canadian-stocks-and-etfs) from Yahoo Finance, and [Russian shares and ETFs](/markets/symbol-search#russian-shares-and-etfs) from the Moscow Exchange, 15 minutes late: see [Data sources](/markets/data-sources). |
 | **Indices** | [US indices](/markets/symbol-search#indices) from Yahoo Finance, and index CFDs from Tiingo or Oanda. |
 | **Forex** | Currency pairs, metals and index CFDs from Tiingo or Oanda. Needs a token or account: see [Forex](/markets/forex). Newer builds also list [biquote](/markets/data-sources#biquote), with no key. |
 | **Predictions** | Polymarket and Kalshi. Use the provider dropdown to switch. |

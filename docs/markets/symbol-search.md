@@ -29,7 +29,7 @@ A [perpetual](/markets/data-sources#perpetual-futures), such as `BTCUSDT.P`, is 
 
 ![The picker before typing, listing popular markets](/images/markets/symbol-picker-popular.png)
 
-Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). See [Data sources](/markets/data-sources).
+Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free keys. Until Alpaca's are set, a card at the bottom of the list says **Get deeper stock history with Alpaca** and offers **Open Settings**; Yahoo results work without it. Yahoo lists US stocks and ETFs, [Canadian listings](#canadian-stocks-and-etfs) and [US indices](#indices). The Moscow Exchange lists [Russian shares and ETFs](#russian-shares-and-etfs), also with no setup. See [Data sources](/markets/data-sources).
 
 ![The Alpaca card at the bottom of the list](/images/markets/symbol-picker-alpaca.png)
 
@@ -39,7 +39,7 @@ Stocks are searched on Yahoo Finance with no setup, and on Alpaca with your free
 The **ETFs** tab is not in the latest release yet.
 :::
 
-The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
+The **ETFs** tab lists exchange-traded funds such as `SPY`, `QQQ` and `GLD`; **Stocks** lists company shares only. **All** and [**Options**](#options) show both. With nothing typed, the tab lists the funds you picked recently, or a few well-known ones. Funds come from Yahoo Finance, the [Moscow Exchange](#russian-shares-and-etfs) and, with your keys, from Alpaca, and **All venues** narrows the list to one of them. A fund's row says **ETF** where a stock's says **Stock**.
 
 Yahoo Finance also lists exchange-traded funds on European exchanges, found by their ticker suffix: `.PA` (Paris), `.AS` (Amsterdam), `.BR` (Brussels), `.DE` (Xetra), `.MI` (Milan), `.MC` (Madrid), `.VI` (Vienna) and `.SW` (Zurich), such as `IWDA.AS` or `SXR8.DE`. A fund is listed only when Yahoo prices it in its exchange's currency (euros, or Swiss francs for `.SW`), and its price shows that currency. Shares on those exchanges are not listed, nor are funds in London, and a European fund has no options, company events or financials.
 
@@ -54,6 +54,17 @@ Yahoo Finance lists shares and ETFs on the Toronto Stock Exchange (`.TO`) and th
 Prices are in Canadian dollars; US dollar units such as `DLR-U.TO` are in US dollars. Charts follow Toronto's session, 9:30 to 16:00 Eastern, with its own holidays and its early close on 24 December. There is no pre or post market, no options, company events or financials, and Cboe Canada (`.NE`) is not listed.
 
 A [portfolio](/portfolio/overview) holds these listings in Canadian dollars and converts them to the currency it shows, which can be the Canadian dollar.
+
+## Russian shares and ETFs
+
+The Moscow Exchange (MOEX) lists the shares, depositary receipts and ETFs of its main board, with no key. They are under **Stocks**, **ETFs** and **All**, grouped as **Moscow Exchange**. Search by ticker or by company name, in Latin or Russian letters: `sber`, `gazprom` or `Сбербанк`. A watchlist imports one as `MOEX:SBER`.
+
+- Prices are in roubles, and 15 minutes late. DegenView [marks them as delayed](#delayed-prices).
+- Candles come in 1m, 10m, 1h, 1D, 1W, 1M and 3M; other lengths are built from them. Days, weeks and months are cut on the Moscow clock, and weekends are drawn because the exchange trades on them. Older history loads as you scroll back: daily candles reach 2007, shorter ones late 2011.
+- The market reads as open on weekdays from 06:50 to 23:50 and on Saturdays and Sundays from 09:50 to 19:00, Moscow time, with short breaks on weekdays. The exchange's holidays are not taken into account. A chart refreshes about every 20 seconds while it is open; there is no live stream.
+- Units of open mutual funds, which the board names by ISIN, are not listed.
+- Indices such as IMOEX and RTSI, bonds and futures cannot be charted.
+- A share is priced in roubles, so it cannot be added to a [portfolio](/portfolio/transactions). It has no options, company events or financials.
 
 ## Indices
 
@@ -174,7 +185,7 @@ A contract is a market like any other: it can go on a chart, a [watchlist](/mark
 
 ## Delayed prices
 
-Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
+Yahoo Finance publishes some markets late: the indices `^RUT`, `^NYA`, `^OEX`, `^MID` and `^VIX` by about 15 minutes, and its [futures](#futures-and-currency-pairs) by about 10. [Options](#options) and [Russian shares and ETFs](#russian-shares-and-etfs) are marked as 15 minutes late too. DegenView marks them, here with the 15 minutes of an index:
 
 - the chart title says **15 min delayed**, or shows **D** where there is no room, and **D** stands beside the last price;
 - [watchlists](/markets/watchlists) show **D** beside the name, **Delayed** in the **Status** column, and the delay in the details card;
