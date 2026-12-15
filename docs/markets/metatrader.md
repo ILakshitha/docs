@@ -8,10 +8,14 @@ DegenView never trades on these symbols, and the bridge never places an order.
 
 ## Set it up
 
-1. In DegenView, open **Settings ▸ Data Sources ▸ Add a source ▸ Add a push source…**, name it, keep **adding symbols** on and copy the token.
+1. In DegenView, open **Settings ▸ Data Sources ▸ Add a source ▸ Add MetaTrader 5…**. The source is made at once, and a sheet shows its token and the steps below.
 2. Start MetaTrader 5 and log in to your account. A demo account works.
-3. Download `DegenViewMT5Bridge.exe` from the [MT5 Bridge releases](https://github.com/degenview/mt5-bridge/releases/latest) and run it. It is one file with nothing to install.
-4. Paste the token into **Push token** and press **Start**.
+3. Download `DegenViewMT5Bridge.exe` with **Download the bridge** (or from the [MT5 Bridge releases](https://github.com/degenview/mt5-bridge/releases/latest)) and run it. It is one file with nothing to install.
+4. Press **Copy token** in DegenView, paste it into **Push token** in the bridge and press **Start**.
+
+The sheet says **Waiting for the bridge to connect…** until prices arrive, then **Receiving** with the symbols and how many observations came in. The source stays in **Settings ▸ Data Sources**, where you can look at its details, turn it off or remove it.
+
+The token is shown once. If you lose it, use **More ▸ New token…** on the source. The source is an ordinary [push source](/markets/push-data), so you can also add one by hand with **Add a push source…**.
 
 DegenView must be open for the whole time: it listens only on this computer, and only while it runs. If it is closed, the bridge keeps trying and sends what it missed when DegenView opens again.
 
@@ -40,12 +44,12 @@ If your broker keeps another clock, ask it, or compare a chart's newest candle w
 - **Volume.** The number of price changes (tick volume), which is all that forex has.
 - **Prices are your broker's.** They are CFD prices with your broker's spread, not an exchange's, and they differ from other sources of the same pair.
 
-Under **Advanced** you can change the **DegenView address**, the **Name prefix** (`MT5_` keeps these symbols apart from your other `CUSTOM:` ones) and the **terminal64.exe** to use. Leave that path empty unless you run several MetaTrader 5 programs at once.
+The window also has **DegenView address**, **Name prefix** (`MT5_` keeps these symbols apart from your other `CUSTOM:` ones) and **terminal64.exe**. Leave that path empty unless you run several MetaTrader 5 programs at once.
 
 ## If it does not work
 
 - **It cannot connect to MetaTrader 5.** Log in to an account in the terminal first, and leave the terminal64.exe field empty.
-- **It cannot reach DegenView.** Open DegenView, check that the push source is enabled, and that the address under **Advanced** is the one in the source's settings.
+- **It cannot reach DegenView.** Open DegenView, check that the push source is enabled, and that the **DegenView address** is the one in the source's settings.
 - **The token is refused.** Copy it again, or use **More ▸ New token…** on the source.
 - **Candles are hours off.** The **Broker clock** is wrong. Change it, then use **More ▸ Clear data…** on the push source and press **Start** again: candles already sent keep their old times, and the bridge sends the history again.
 - **Nothing is sent.** Check that the symbols are in **Market Watch** and that the terminal shows their prices.
