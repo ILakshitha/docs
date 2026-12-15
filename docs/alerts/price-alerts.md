@@ -73,7 +73,6 @@ Percentage alerts cannot be dragged. Alerts in a currency with no exchange rate 
 ## Limits
 
 - An AI assistant using the [MCP server](/mcp/setup) cannot create a new price alert once you already have 500.
-- An AI assistant using the [MCP server](/mcp/setup) can list a **Crossing** alert and change its level, currency, frequency or note, but it cannot create one or change its direction.
 - Prediction markets and CoinMarketCap indices do not support alerts.
 - Alerts are not available during [replay](/trading/replay).
 
