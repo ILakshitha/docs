@@ -55,6 +55,16 @@ It uses the same data as the window, so the same things apply:
 
 No new permission is needed: it is part of **Markets**.
 
+## Fear & Greed Index
+
+An assistant allowed to read markets can read CoinMarketCap's Crypto Fear & Greed Index, the figure the CoinMarketCap gauge on a chart shows. It gets the current value from 0 (extreme fear) to 100 (extreme greed), what CoinMarketCap calls it, when the reading was taken, how it compares with yesterday, last week and last month, and the daily readings of the last 30 days, or up to a year if it asks for more.
+
+- It works without a CoinMarketCap key. A [key](/markets/data-sources#coinmarketcap-key-optional) saved in Settings is used when there is one, and raises the limits.
+- The index changes about once a day, and DegenView keeps an answer for an hour, so asking again straight away gives the same numbers.
+- If CoinMarketCap cannot be reached, or refuses, the assistant is told why instead of getting an empty answer.
+
+No new permission is needed: it is part of **Markets**.
+
 ## Working with Pine scripts
 
 Every Pine tool identifies a script by its **script ID**, not by its name, because two scripts can share a name. An assistant gets the ID from the script list, which also shows each script's name. You can simply tell it a script's name: it can ask the list for scripts whose name contains that text and pick the match. If two scripts match, a good assistant asks you which one you mean.
