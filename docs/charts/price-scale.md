@@ -43,6 +43,19 @@ By default the price axis fits everything the chart draws on it: the candles, co
 
 **Scale price chart only** is set per chart, saved with your layout and carried by chart templates. **Chart settings ▸ Appearance ▸ Scales** has the same switch.
 
+## Countdown to bar close
+
+Right-click the price axis and turn on **Countdown to bar close** to see how long the forming bar has left. It sits under the last price on the axis and reads `MM:SS` under an hour, `HH:MM:SS` under a day and `2d 14h` from a day on.
+
+It counts on crypto, currency pairs, futures and US and Toronto shares, ETFs and indices. A share's bars follow its session, so:
+
+- A bar of an hour or less closes where the session cuts it. An hour bar opens at 09:30, 10:30 and so on, and the last one of a session ends at the close, or at 1 pm on a half day.
+- A day closes at the close, and a week or month at the close of its last trading day: Thursday's, when Good Friday falls in the week.
+- With the extended, 24 hour or 23 hour [session](/charts/charts#extended-and-overnight-hours) chosen, the countdown follows those hours: it runs in the pre market and after hours, and the night where the provider has one.
+- It is hidden while the market is shut: outside the session, at weekends and on holidays.
+
+It is also hidden on Renko, Kagi, Line Break, Point & Figure and Range charts, whose bars close on price moves, in replay, and on markets whose hours the app does not keep (European, Saudi, Vietnamese and Russian shares), options and formulas of shares.
+
 ## Good to know
 
 - Percent and Indexed change only the axis labels and the crosshair tag. Drawings, alerts, orders and the open-high-low-close box still use real prices.
