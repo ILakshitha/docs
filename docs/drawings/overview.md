@@ -126,7 +126,7 @@ Right-click a drawing for its menu: **Settings…**, **Copy**, **Duplicate**, **
 
 ### Templates and defaults
 
-The **Template** button in the dialog saves a tool's style as a template, applies one, makes the current style the default for new drawings of that tool, or resets it. Templates are per tool and carry style only. They are separate from [chart templates](/charts/settings-templates).
+The **Template** button in the dialog saves a tool's style as a template, applies one, makes the current style the default for new drawings of that tool, or resets it. Templates are per tool and carry style only. Saving under a name that is already taken asks whether to replace that template with the current style, so you can correct a template without deleting it first. They are separate from [chart templates](/charts/settings-templates).
 
 ### Copy, paste and undo
 
