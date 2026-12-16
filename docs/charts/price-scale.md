@@ -14,7 +14,7 @@ The price scale is the axis on the right of a chart. It has four modes, set per 
 ## How to change the mode
 
 - Click the small button where the price and time axes meet, and pick a mode from the menu.
-- Right-click the price axis and pick a mode, or **Reset price scale**.
+- Right-click the price axis and pick a mode.
 - Open **Chart settings ▸ Appearance**, then **Price axis ▸ Scale**.
 - Press ⌥P for Percent or ⌥L for Logarithmic (Alt+P and Alt+L on Windows and Linux). Pressing the active mode's key returns to Regular. They act on the focused chart and are ignored while you are typing in a text field. Indexed to 100 has no shortcut.
 
@@ -33,6 +33,15 @@ Inverting the scale is not in the latest release yet.
 - Press ⌥I (Alt+I on Windows and Linux) on the focused chart. Press it again to turn the scale back.
 
 Drawings, alerts and orders keep their prices, so they move with the candles. Dragging the chart up or down still follows your pointer. Column charts hang from the top, while Area and Baseline charts still fill to the bottom. A Pine script's `location.abovebar` and `location.belowbar` markers stay on the same side of the price, so they swap sides on the screen.
+
+## What the range fits
+
+By default the price axis fits everything the chart draws on it: the candles, compared markets and every indicator or script plotted on the price scale. Right-click the price axis for the two checks that change that, the same as TradingView's:
+
+- **Auto (fits data to screen)** is checked while the axis follows the bars you can see. Uncheck it to pin the range as it is now, so scrolling no longer rescales the chart. Check it again to fit the data once more. Dragging the chart up or down, or stretching the axis, also unchecks it, and double-clicking the axis checks it again.
+- **Scale price chart only** makes the range fit the candles and compared markets alone. An indicator far from the price, such as a distant band or a script line at three times the close, is then drawn off the scale instead of squeezing the candles into a thin strip. Indicators in their own pane are not affected.
+
+**Scale price chart only** is set per chart, saved with your layout and carried by chart templates. **Chart settings ▸ Appearance ▸ Scales** has the same switch.
 
 ## Good to know
 
