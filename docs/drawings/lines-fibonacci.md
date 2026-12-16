@@ -55,6 +55,18 @@ Use **Add level** for more and **Restore defaults** to go back. A list holds up 
 Levels come from the drawing's stored prices, so they are the same on every [price scale](/charts/price-scale) mode. A Gann angle is a ratio of price to time, not an angle on your screen. **Gann square fixed** stays square on screen.
 :::
 
+### Level labels
+
+A level's label shows its ratio and price beside its line. In the **Style** tab, **Label position** sets where along the level the label sits:
+
+- **Left** and **Right** put the label just outside that end of the level, as TradingView does. A label whose end is out of view is not shown.
+- **Center** puts the label in the middle of the level.
+- When a level runs on to the edge of the chart, the label sits at that edge instead and the line carries on after it.
+
+**Label placement** sets the label sitting on its line (**Bottom**), across it (**Middle**) or hanging under it (**Top**). A label set across a level cuts the level behind it, with a small gap on each side. A **Fib channel** keeps its labels at the ends of its levels, even when the levels are extended.
+
+![Fib retracement labels set outside the left end of the levels](/images/drawings/fib-labels-outside.png)
+
 ![A Gann fan on made-up sample candles](/images/drawings/gann-fan.png)
 
 ## Not offered
