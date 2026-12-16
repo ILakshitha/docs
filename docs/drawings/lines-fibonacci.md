@@ -17,7 +17,11 @@ Use these tools to mark support and resistance, trends, channels and the classic
 - **Parallel channel**, **Flat top/bottom** and **Disjoint channel** take three clicks: the first edge, then the second.
 - **Regression trend** fits a line through the price over the bars you choose, with bands around it.
 - Pitchforks take three points.
-- Lines can carry text. Select one and use **Add text** in the floating toolbar.
+- Lines can carry text. Select one and use **Add text** in the floating toolbar. In the **Text** tab, **Alignment** moves the text along the line and **Position** sets it above (**Top**), on (**Middle**) or below (**Bottom**) the line. Text set on a line cuts the line behind it and leaves a small gap on each side, as TradingView does. A dashed line starts its pattern again after the gap.
+
+![Text set on a sloped and a horizontal line, which are cut behind it](/images/drawings/line-text.png)
+
+- On a **Vertical line**, **Alignment** picks the side of the line and **Position** moves the text along it. **Center** puts the text on the line, which cuts it.
 
 ![Example channels on made-up sample candles](/images/drawings/channels.png)
 
