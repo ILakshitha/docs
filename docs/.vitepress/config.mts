@@ -36,6 +36,17 @@ export default defineConfig({
       ['meta', { property: 'og:url', content: `${SITE}/${path}` }],
     ]
   },
+  markdown: {
+    // Show `{{close}}` in inline code as written; Vue would otherwise replace it with nothing.
+    config(md) {
+      const inlineCode = md.renderer.rules.code_inline!
+      md.renderer.rules.code_inline = (tokens, index, ...rest) => {
+        tokens[index].attrSet('v-pre', '')
+        return inlineCode(tokens, index, ...rest)
+      }
+    },
+  },
+
   themeConfig: {
     siteTitle: 'DegenView',
     // Decorative: the title beside it names the site.

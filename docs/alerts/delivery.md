@@ -43,7 +43,12 @@ In the alert editor, use **Send to webhooks** to choose which endpoints receive 
 
 The alert's message is sent as the body. Valid JSON goes out as `application/json`, anything else as `text/plain`. The default price-alert message is `{{ticker}} alert: {{close}}`. You can use these placeholders:
 
-`{{ticker}}` `{{exchange}}` `{{open}}` `{{high}}` `{{low}}` `{{close}}` `{{volume}}` `{{time}}` `{{timenow}}` `{{interval}}`
+| Alert | Placeholders |
+| --- | --- |
+| Price alerts | `{{ticker}}` `{{exchange}}` `{{close}}` `{{timenow}}` |
+| Script alerts | `{{ticker}}` `{{exchange}}` `{{open}}` `{{high}}` `{{low}}` `{{close}}` `{{volume}}` `{{time}}` `{{timenow}}` `{{interval}}` |
+
+In a price alert, `{{close}}` is the price that triggered it. A price alert watches the price and not a chart's bars, so it has no value for the other placeholders and sends them as you typed them.
 
 ### Secrets
 
