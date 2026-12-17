@@ -56,6 +56,8 @@ DegenView does not see a correction the server makes to older rows: use **More �
 
 If the stream has a web address for past data, enter it as the **History address**: DegenView asks it when it connects and after each interruption. Without one, whatever was sent while there was no connection is missing, and **Details** counts the interruptions.
 
+For dxFeed there is a ready-made card, **Add dxFeed…**: see [dxFeed candles](/markets/dxfeed).
+
 ## Chart a database
 
 **Add a source ▸ Add a database…** reads a SQLite file or a PostgreSQL server with one query of your own:
