@@ -46,9 +46,9 @@ The alert's message is sent as the body. Valid JSON goes out as `application/jso
 | Alert | Placeholders |
 | --- | --- |
 | Price alerts | `{{ticker}}` `{{exchange}}` `{{close}}` `{{timenow}}` |
-| Script alerts | `{{ticker}}` `{{exchange}}` `{{open}}` `{{high}}` `{{low}}` `{{close}}` `{{volume}}` `{{time}}` `{{timenow}}` `{{interval}}` |
+| Script alerts from `alertcondition()` | `{{ticker}}` `{{exchange}}` `{{open}}` `{{high}}` `{{low}}` `{{close}}` `{{volume}}` `{{time}}` `{{timenow}}` `{{interval}}` |
 
-In a price alert, `{{close}}` is the price that triggered it. A price alert watches the price and not a chart's bars, so it has no value for the other placeholders and sends them as you typed them.
+In a price alert, `{{close}}` is the price that triggered it. A price alert watches the price and not a chart's bars, so it has no value for the other placeholders and sends them as you typed them. A script's `alert()` call sends its text as written: placeholders in it are not filled.
 
 ### Secrets
 
